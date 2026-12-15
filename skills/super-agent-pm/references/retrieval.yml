@@ -1,0 +1,18 @@
+schema: sffunction@1
+function_id: func_super_agent_pm
+name: super-agent-pm
+queries:
+  - "通用大型项目总控 多智能体编排 Super Agent PM 跨宿主 战役拆解"
+  - "非 DSH 宿主 Codex Antigravity WorkBuddy Claude Code ZCode 9 维自主宿主可行性深评 宿主能力映射卡 三态降级"
+  - "四档风险路由 四级抽象兵种 什么时候用轻量执行体 什么时候用独立根会话 git worktree 物理隔离"
+  - "Mandate 委派信封 四格归属留痕 单一真相源口径联动 盘面实证 双档回执 15行 25行 HANDBACK 退单"
+  - "多写者并发 scope_guard.py 派前写面冲突账本 覆写前备份 历史版本 资源软锁防覆盖"
+  - "接入新 MCP 外部工具并发安全评估 可插拔工具黑盒四问 整包覆写防双写 不可逆人门 Human Gate"
+  - "跨行业复杂项目 3 样板前置闸门 单主笔连贯接力 隐性元数据零失真 alt 备注 隐藏行列"
+  - "异构模型盲审 盲审三级分流 PM 专属上下文直出例外 SESSION_STATE 硬性计数心跳 pending_jobs"
+  - "DSH 0.3.0 满血加速卡 subagent session_send_message de_session de_broadcast 三步握手 ledger.jsonl P1-P8 共存让位"
+negative_queries:
+  - "单文件小修 单点 bug 修复 普通单人写代码"
+  - "某个具体 MCP 工具或飞书 Office 视频渲染 API 的参数语法怎么调"
+  - "常规单分支 git commit 或单人代码重构"
+notes: "正向检索词覆盖跨宿主通用 PM 总控、9 维自主宿主可行性深评与三态降级、四档路由与四级抽象兵种、Mandate 闭环与盘面实证双档回执、scope_guard.py 派前防撞、可插拔工具四问、3 样板前置与隐性元数据零失真、PM 直出例外、硬性计数心跳、异构模型盲审三级分流以及 DSH 0.3.0 满血加速卡；负向检索词显式排除单人常规任务与具体领域外设 API 语法查询。"

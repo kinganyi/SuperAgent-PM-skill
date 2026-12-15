@@ -1,0 +1,21 @@
+{
+  "name": "SuperAgent-PM-Skill",
+  "owner": {
+    "name": "kinganyi",
+    "url": "https://github.com/kinganyi"
+  },
+  "metadata": {
+    "description": "Cross-host universal project management and multi-agent orchestration skill (Super Agent PM v2.0.0) with zero-dependency verification scripts.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "super-agent-pm",
+      "source": ".",
+      "description": "Universal multi-agent project governance and orchestration skill bundling skills/super-agent-pm with 5 zero-dependency verification scripts.",
+      "category": "Developer Tools",
+      "tags": ["Productivity", "Developer Tools", "multi-agent", "project-management", "orchestration", "agent-skill"],
+      "skills": ["./skills/super-agent-pm"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "super-agent-pm",
+  "version": "2.0.0",
+  "description": "Cross-host universal project management & multi-agent orchestration skill (Super Agent PM): 9-dimension host self-assessment, 4-tier risk routing, immutable Mandate envelopes, write-scope conflict guard, SESSION_STATE heartbeat, heterogeneous blind review, and DSH 0.3.0 accelerator card.",
+  "author": {
+    "name": "kinganyi",
+    "url": "https://github.com/kinganyi"
+  },
+  "repository": "https://github.com/kinganyi/SuperAgent-PM-Skill",
+  "license": "MIT",
+  "icon": "assets/logo.png",
+  "keywords": ["multi-agent", "project-management", "agent-skill", "orchestration", "mandate", "write-scope", "blind-review", "claude-code", "codex", "dsh"]
+}

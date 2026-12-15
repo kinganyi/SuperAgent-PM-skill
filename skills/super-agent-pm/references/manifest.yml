@@ -1,0 +1,37 @@
+schema: sffunction@1
+function_id: func_super_agent_pm
+name: super-agent-pm
+role: lead
+level: L3
+owner_principal_id: human:anyi
+summary: "面向任意 Agent 宿主（DSH/Codex/Antigravity/WorkBuddy/Claude Code/ZCode 等）的通用大型项目总控（Super Agent PM）元治理职能。以 9 维自主宿主深评与三态降级、四并发拓扑与 3 样板前置、可插拔工具黑盒四问、Mandate 盘面实证闭环、scope_guard 派前防撞、隐性元数据零失真、硬心跳快照与异构模型盲审三级分流守住复杂协同底线，并内置 DSH 0.3.0 满血加速卡。"
+covers:
+  - "跨宿主 9 维自主可行性深评协议与三态降级映射（原生满血 / 脚本与文件协议替代 / 能力缺失已降级），生成战役专属《宿主能力映射卡》并支持 DSH 宿主识别后直跳加速卡"
+  - "跨行业大型项目的四种通用并发拓扑与三项前置/终局护栏：Phase 0 共享基座冻结 + 3 样板前置闸门、Phase 1 无交集并行扇出 + 覆写前备份历史版本、单主笔连贯接力、Phase 2 单点总装与隐性元数据零失真验收"
+  - "通用四档风险路由与四级抽象兵种选型（无历史轻量执行体 / 角色化流水线 / 独立自治根会话 / 受限批处理原语）、单向升档熔断与同仓多写者 git worktree 物理隔离"
+  - "控制面归中央 PM 的不可变 Mandate 信封（四格归属留痕、串行前置依赖、单一真相源口径联动与内嵌回执骨架）、双档读指针回执（常规 ≤15 行 / 复杂 ≤25 行 + 盘面实证）、三步跨线握手与 HANDBACK 超界退单"
+  - "任意外部业务工具、MCP 服务、CLI 与桌面外设的可插拔黑盒定性四问（状态共享性、写入粒度、可逆性与外发人门、含隐性元数据层的客观可检验性）与派前防撞账本 scope_guard.py"
+  - "五道认知与注意力防火墙：PM 控制面写边界与专属上下文直出例外（三条件 ≤1500 字）、单一三态总台账与 SESSION_STATE.md 硬性计数心跳（含 pending_jobs 与压缩恢复先读盘）、证据覆盖度对齐与强制异构模型盲审三级分流"
+  - "DSH 0.3.0 满血加速卡（A. 原生长期层 + B. 过渡期插件插槽层，吸收 ledger.jsonl 终态契约与 P1-P8 官方共存让位协议）"
+does_not_cover:
+  - "改动面 ≤2 个紧耦合文件、单线常规编码、简单脚本修复或无法定义客观判据的单人任务（应直接单人闭环，不启动多代理编排）"
+  - "特定业务软件、领域 MCP 服务、视频引擎或办公套件的具体 API 参数手册（具体操作语法由执行会话按需加载对应领域技能自主完成）"
+  - "未经人类签字确认直接执行外发消息、公开发布内容、删改线上生产表或真实日程、不可恢复硬删除或擅自降低验收标准"
+depends_on:
+  - "host-slot:delegation_runtime"
+  - "host-slot:human_approval_gate"
+  - "host-slot:workspace_isolation_or_worktree"
+  - "host-slot:cross_session_or_file_handoff"
+  - "scripts:scope_guard"
+  - "scripts:mandate_envelope_check"
+  - "scripts:campaign_doc_check"
+  - "adapter-optional:dsh-0.3.0"
+refs:
+  - "procedures/00-host-self-assessment.md"
+  - "procedures/01-arsenal-and-routing.md"
+  - "procedures/02-mandate-and-communication.md"
+  - "procedures/03-pluggable-tools-and-topologies.md"
+  - "procedures/04-attention-and-verification.md"
+  - "adapters/dsh.md"
+  - "criteria/pm-orchestration-gates.md"
+  - "cases/battle-lessons.md"
