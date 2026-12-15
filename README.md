@@ -17,6 +17,20 @@
   </p>
 </div>
 
+<div align="center">
+  <h3>🎬 0.1 版宣传片（由 MOGA 制作）</h3>
+  <a href="./assets/promo-v0.1.mp4">
+    <img src="./assets/promo-v0.1-poster.jpg" alt="Super Agent PM 0.1 版宣传片 — 点击观看" width="860" />
+  </a>
+  <p>
+    <sub>
+      ▶ <strong><a href="./assets/promo-v0.1.mp4">观看 0.1 版宣传片（40 秒 · 1080p · 原创配乐）</a></strong><br/>
+      五幕说人话：乱了 → 总控 → 派活 → 并行 → 交付。不讲黑话，只讲「AI 开了一堆，活怎么越干越乱」到底怎么被一个总控接住。<br/>
+      本片由 <a href="https://trymoga.app"><strong>MOGA（trymoga.app）</strong></a> 制作，特别鸣谢 <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a> 开源仓库。
+    </sub>
+  </p>
+</div>
+
 ---
 
 ## 为什么大型多 Agent 项目总是跑偏？
@@ -177,7 +191,9 @@ SuperAgent-PM-Skill/
 │   ├── plugin.json               # Cursor 插件标准清单
 │   └── marketplace.json          # Cursor Marketplace 索引清单 (Developer Tools / Productivity)
 ├── assets/
-│   └── logo.png                  # 512x512 ANYI 品牌图标
+│   ├── logo.png                  # 512x512 ANYI 品牌图标
+│   ├── promo-v0.1-poster.jpg     # 0.1 版宣传片高清海报
+│   └── promo-v0.1.mp4            # 0.1 版 40s 1080p 宣传片（MOGA 制作 · 原创配乐）
 ├── skills/
 │   └── super-agent-pm/
 │       ├── SKILL.md              # L1 路由与协议热路径

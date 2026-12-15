@@ -17,6 +17,20 @@
   </p>
 </div>
 
+<div align="center">
+  <h3>🎬 v0.1 Promo Film (Made with MOGA)</h3>
+  <a href="./assets/promo-v0.1.mp4">
+    <img src="./assets/promo-v0.1-poster.jpg" alt="Super Agent PM v0.1 Promo Film — Click to Watch" width="860" />
+  </a>
+  <p>
+    <sub>
+      ▶ <strong><a href="./assets/promo-v0.1.mp4">Watch the v0.1 Promo Film (40s · 1080p · original score)</a></strong><br/>
+      Five plain-spoken acts: Chaos → Control → Clear Assignments → Parallel &amp; Verify → Handoff. No jargon — just how a single PM keeps a pile of AIs from making work messier.<br/>
+      Crafted with <a href="https://trymoga.app"><strong>MOGA (trymoga.app)</strong></a>; special thanks to <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a>.
+    </sub>
+  </p>
+</div>
+
 ---
 
 ## Why Complex Multi-Agent Projects Drift
@@ -180,7 +194,9 @@ SuperAgent-PM-Skill/
 │   ├── plugin.json               # Cursor Plugin manifest
 │   └── marketplace.json          # Cursor Marketplace catalog (Developer Tools / Productivity)
 ├── assets/
-│   └── logo.png                  # 512x512 ANYI brand icon
+│   ├── logo.png                  # 512x512 ANYI brand icon
+│   ├── promo-v0.1-poster.jpg     # v0.1 promo poster
+│   └── promo-v0.1.mp4            # v0.1 40s 1080p promo film (made with MOGA, original score)
 ├── skills/
 │   └── super-agent-pm/
 │       ├── SKILL.md              # L1 routing & protocol hot path
