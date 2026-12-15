@@ -5,17 +5,26 @@
     "url": "https://github.com/kinganyi"
   },
   "metadata": {
-    "description": "Cross-host universal project management and multi-agent orchestration skill (Super Agent PM v2.0.0) with zero-dependency verification scripts.",
+    "description": "跨宿主通用大型项目总控与多智能体编排技能（Super Agent PM v2.0.0），含 5 个零依赖校验脚本。Cross-host universal project governance skill with zero-dependency verification scripts.",
     "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "super-agent-pm",
       "source": ".",
-      "description": "Universal multi-agent project governance and orchestration skill bundling skills/super-agent-pm with 5 zero-dependency verification scripts.",
+      "description": "跨宿主通用大型项目总控与多智能体编排技能包（skills/super-agent-pm），含 5 个零依赖变异自证校验脚本与 DSH 0.3.0 满血加速卡。",
       "category": "Developer Tools",
-      "tags": ["Productivity", "Developer Tools", "multi-agent", "project-management", "orchestration", "agent-skill"],
-      "skills": ["./skills/super-agent-pm"]
+      "tags": [
+        "Productivity",
+        "Developer Tools",
+        "multi-agent",
+        "project-management",
+        "orchestration",
+        "agent-skill"
+      ],
+      "skills": [
+        "./skills/super-agent-pm"
+      ]
     }
   ]
 }
