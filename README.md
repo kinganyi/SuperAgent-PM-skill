@@ -19,14 +19,12 @@
 
 <div align="center">
   <h3>🎬 0.1 版宣传片（由 MOGA 制作）</h3>
-  <a href="./assets/promo-v0.1.mp4">
-    <img src="./assets/promo-v0.1-poster.jpg" alt="Super Agent PM 0.1 版宣传片 — 点击观看" width="860" />
-  </a>
+  <video src="https://github.com/user-attachments/assets/374fe3e8-5e0d-4e1e-919a-3bec19e6814c" controls width="860"></video>
   <p>
     <sub>
-      ▶ <strong><a href="./assets/promo-v0.1.mp4">观看 0.1 版宣传片（40 秒 · 1080p · 原创配乐）</a></strong><br/>
+      🔊 <em>提示：点击播放后，如未自动出声，请点开播放器右下方的小喇叭取消静音，即可聆听 48kHz 原创手账配乐（40 秒 · 1080p）。</em><br/>
       五幕说人话：乱了 → 总控 → 派活 → 并行 → 交付。不讲黑话，只讲「AI 开了一堆，活怎么越干越乱」到底怎么被一个总控接住。<br/>
-      本片由 <a href="https://trymoga.app"><strong>MOGA（trymoga.app）</strong></a> 制作，特别鸣谢 <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a> 开源仓库。
+      本片由 <a href="https://trymoga.app"><strong>MOGA（trymoga.app）</strong></a> 制作，特别鸣谢 <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a> 开源仓库 · <a href="./assets/promo-v0.1.mp4">备用下载 MP4（8.2 MB）</a>
     </sub>
   </p>
 </div>

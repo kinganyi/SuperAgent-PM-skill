@@ -19,14 +19,12 @@
 
 <div align="center">
   <h3>🎬 v0.1 Promo Film (Made with MOGA)</h3>
-  <a href="./assets/promo-v0.1.mp4">
-    <img src="./assets/promo-v0.1-poster.jpg" alt="Super Agent PM v0.1 Promo Film — Click to Watch" width="860" />
-  </a>
+  <video src="https://github.com/user-attachments/assets/374fe3e8-5e0d-4e1e-919a-3bec19e6814c" controls width="860"></video>
   <p>
     <sub>
-      ▶ <strong><a href="./assets/promo-v0.1.mp4">Watch the v0.1 Promo Film (40s · 1080p · original score)</a></strong><br/>
+      🔊 <em>Tip: Click play and unmute the speaker icon at the bottom-right of the player to hear the original 48kHz paper-workshop score (40s · 1080p).</em><br/>
       Five plain-spoken acts: Chaos → Control → Clear Assignments → Parallel &amp; Verify → Handoff. No jargon — just how a single PM keeps a pile of AIs from making work messier.<br/>
-      Crafted with <a href="https://trymoga.app"><strong>MOGA (trymoga.app)</strong></a>; special thanks to <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a>.
+      Crafted with <a href="https://trymoga.app"><strong>MOGA (trymoga.app)</strong></a>; special thanks to <a href="https://github.com/HumanHarness/MOGA"><strong>HumanHarness/MOGA</strong></a> · <a href="./assets/promo-v0.1.mp4">Download MP4 backup (8.2 MB)</a>
     </sub>
   </p>
 </div>
